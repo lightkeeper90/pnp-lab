@@ -1,0 +1,175 @@
+{
+ "branch": "circuits",
+ "data": {
+  "basis": "AND, OR, NOT; NOT free; size = number of leaves; constants recorded as size 0",
+  "counting_argument": [
+   {
+    "functions": "2^8",
+    "functions_decimal_digits": 3,
+    "half_that_size": 1,
+    "log2_share_of_functions_within_half_that_size_at_most": -5,
+    "measured_largest_size": 10,
+    "smallest_size_whose_bound_covers_all_functions": 3,
+    "some_function_needs_at_least": 3,
+    "variables": 3
+   },
+   {
+    "functions": "2^16",
+    "functions_decimal_digits": 5,
+    "half_that_size": 2,
+    "log2_share_of_functions_within_half_that_size_at_most": -8,
+    "measured_largest_size": 16,
+    "smallest_size_whose_bound_covers_all_functions": 4,
+    "some_function_needs_at_least": 4,
+    "variables": 4
+   },
+   {
+    "functions": "2^32",
+    "functions_decimal_digits": 10,
+    "half_that_size": 3,
+    "log2_share_of_functions_within_half_that_size_at_most": -18,
+    "smallest_size_whose_bound_covers_all_functions": 7,
+    "some_function_needs_at_least": 7,
+    "variables": 5
+   },
+   {
+    "functions": "2^64",
+    "functions_decimal_digits": 20,
+    "half_that_size": 6,
+    "log2_share_of_functions_within_half_that_size_at_most": -32,
+    "smallest_size_whose_bound_covers_all_functions": 12,
+    "some_function_needs_at_least": 12,
+    "variables": 6
+   },
+   {
+    "functions": "2^128",
+    "functions_decimal_digits": 39,
+    "half_that_size": 10,
+    "log2_share_of_functions_within_half_that_size_at_most": -68,
+    "smallest_size_whose_bound_covers_all_functions": 21,
+    "some_function_needs_at_least": 21,
+    "variables": 7
+   },
+   {
+    "functions": "2^256",
+    "functions_decimal_digits": 78,
+    "half_that_size": 19,
+    "log2_share_of_functions_within_half_that_size_at_most": -133,
+    "smallest_size_whose_bound_covers_all_functions": 39,
+    "some_function_needs_at_least": 39,
+    "variables": 8
+   },
+   {
+    "functions": "2^512",
+    "functions_decimal_digits": 155,
+    "half_that_size": 37,
+    "log2_share_of_functions_within_half_that_size_at_most": -258,
+    "smallest_size_whose_bound_covers_all_functions": 74,
+    "some_function_needs_at_least": 74,
+    "variables": 9
+   },
+   {
+    "functions": "2^1024",
+    "functions_decimal_digits": 309,
+    "half_that_size": 71,
+    "log2_share_of_functions_within_half_that_size_at_most": -517,
+    "smallest_size_whose_bound_covers_all_functions": 142,
+    "some_function_needs_at_least": 142,
+    "variables": 10
+   },
+   {
+    "functions": "2^2048",
+    "functions_decimal_digits": 617,
+    "half_that_size": 138,
+    "log2_share_of_functions_within_half_that_size_at_most": -1033,
+    "smallest_size_whose_bound_covers_all_functions": 277,
+    "some_function_needs_at_least": 277,
+    "variables": 11
+   },
+   {
+    "functions": "2^4096",
+    "functions_decimal_digits": 1234,
+    "half_that_size": 271,
+    "log2_share_of_functions_within_half_that_size_at_most": -2056,
+    "smallest_size_whose_bound_covers_all_functions": 543,
+    "some_function_needs_at_least": 543,
+    "variables": 12
+   }
+  ],
+  "exact": {
+   "3": {
+    "average_size_all_functions": 4.3203,
+    "average_size_nonconstant_functions": 4.3543,
+    "functions": 256,
+    "functions_at_largest_size": 2,
+    "histogram_size_to_count": {
+     "0": 2,
+     "1": 6,
+     "10": 2,
+     "2": 24,
+     "3": 64,
+     "4": 30,
+     "5": 80,
+     "6": 32,
+     "8": 16
+    },
+    "largest_size": 10,
+    "one_hardest_truth_table_per_symmetry_class": [
+     "01101001"
+    ],
+    "parity_and_its_negation_are_among_the_hardest": true,
+    "parity_size": 10,
+    "symmetry_classes_at_largest_size": 1,
+    "symmetry_classes_total": 13,
+    "variables": 3
+   },
+   "4": {
+    "average_size_all_functions": 8.9125,
+    "average_size_nonconstant_functions": 8.9127,
+    "functions": 65536,
+    "functions_at_largest_size": 114,
+    "histogram_size_to_count": {
+     "0": 2,
+     "1": 8,
+     "10": 11536,
+     "11": 5472,
+     "12": 6304,
+     "13": 960,
+     "14": 1472,
+     "15": 96,
+     "16": 114,
+     "2": 48,
+     "3": 256,
+     "4": 940,
+     "5": 2048,
+     "6": 5248,
+     "7": 8672,
+     "8": 11768,
+     "9": 10592
+    },
+    "largest_size": 16,
+    "one_hardest_truth_table_per_symmetry_class": [
+     "0100100110010010",
+     "1000011001101001",
+     "1001011001101001",
+     "1100011001101001"
+    ],
+    "parity_and_its_negation_are_among_the_hardest": true,
+    "parity_size": 16,
+    "symmetry_classes_at_largest_size": 4,
+    "symmetry_classes_total": 221,
+    "variables": 4
+   }
+  },
+  "functions_tested_against_every_split": {
+   "3": 248,
+   "4": 17
+  },
+  "plain_method_checked_up_to_size": {
+   "3": 10,
+   "4": 12
+  }
+ },
+ "experiment": "e08_formula_size",
+ "question": "What is the exact smallest AND/OR/NOT formula for every Boolean function of 3 and 4 variables, and how many functions could small formulas cover at all?"
+}

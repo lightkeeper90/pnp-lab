@@ -1,0 +1,1339 @@
+{
+ "branch": "cryptography",
+ "data": {
+  "forward_runs_checked": 426,
+  "forward_runs_conflicts": 0,
+  "forward_runs_decisions": 0,
+  "rows": [
+   {
+    "N_bit_length_max": 6,
+    "and_gates_total": 12,
+    "cases": [
+     {
+      "N": 35,
+      "conflicts": 0,
+      "decisions": 4,
+      "p": 5,
+      "q": 7
+     },
+     {
+      "N": 49,
+      "conflicts": 0,
+      "decisions": 1,
+      "p": 7,
+      "q": 7
+     },
+     {
+      "N": 25,
+      "conflicts": 0,
+      "decisions": 0,
+      "p": 5,
+      "q": 5
+     }
+    ],
+    "clauses": 98,
+    "forward_bit_ands_k_squared": 9,
+    "full_adders": 3,
+    "half_adders": 3,
+    "k": 3,
+    "k_bit_primes_available": 2,
+    "max_conflicts": 0,
+    "mean_conflicts": 0.0,
+    "median_conflicts": 0,
+    "median_decisions": 1,
+    "median_forced_steps_backward": 26,
+    "median_forced_steps_forward": 27,
+    "min_conflicts": 0,
+    "pairs_of_k_bit_primes_available": 3,
+    "products_solved": 3,
+    "variables": 27
+   },
+   {
+    "N_bit_length_max": 8,
+    "and_gates_total": 20,
+    "cases": [
+     {
+      "N": 169,
+      "conflicts": 2,
+      "decisions": 2,
+      "p": 13,
+      "q": 13
+     },
+     {
+      "N": 143,
+      "conflicts": 0,
+      "decisions": 2,
+      "p": 11,
+      "q": 13
+     },
+     {
+      "N": 121,
+      "conflicts": 0,
+      "decisions": 2,
+      "p": 11,
+      "q": 11
+     }
+    ],
+    "clauses": 198,
+    "forward_bit_ands_k_squared": 16,
+    "full_adders": 8,
+    "half_adders": 4,
+    "k": 4,
+    "k_bit_primes_available": 2,
+    "max_conflicts": 2,
+    "mean_conflicts": 0.6667,
+    "median_conflicts": 0,
+    "median_decisions": 2,
+    "median_forced_steps_backward": 46,
+    "median_forced_steps_forward": 48,
+    "min_conflicts": 0,
+    "pairs_of_k_bit_primes_available": 3,
+    "products_solved": 3,
+    "variables": 48
+   },
+   {
+    "N_bit_length_max": 10,
+    "and_gates_total": 30,
+    "cases": [
+     {
+      "N": 841,
+      "conflicts": 7,
+      "decisions": 9,
+      "p": 29,
+      "q": 29
+     },
+     {
+      "N": 899,
+      "conflicts": 0,
+      "decisions": 3,
+      "p": 29,
+      "q": 31
+     },
+     {
+      "N": 391,
+      "conflicts": 8,
+      "decisions": 9,
+      "p": 17,
+      "q": 23
+     },
+     {
+      "N": 323,
+      "conflicts": 1,
+      "decisions": 4,
+      "p": 17,
+      "q": 19
+     },
+     {
+      "N": 961,
+      "conflicts": 0,
+      "decisions": 3,
+      "p": 31,
+      "q": 31
+     },
+     {
+      "N": 529,
+      "conflicts": 1,
+      "decisions": 3,
+      "p": 23,
+      "q": 23
+     },
+     {
+      "N": 289,
+      "conflicts": 5,
+      "decisions": 11,
+      "p": 17,
+      "q": 17
+     },
+     {
+      "N": 493,
+      "conflicts": 4,
+      "decisions": 9,
+      "p": 17,
+      "q": 29
+     },
+     {
+      "N": 589,
+      "conflicts": 1,
+      "decisions": 3,
+      "p": 19,
+      "q": 31
+     },
+     {
+      "N": 361,
+      "conflicts": 2,
+      "decisions": 4,
+      "p": 19,
+      "q": 19
+     },
+     {
+      "N": 527,
+      "conflicts": 6,
+      "decisions": 7,
+      "p": 17,
+      "q": 31
+     },
+     {
+      "N": 713,
+      "conflicts": 0,
+      "decisions": 3,
+      "p": 23,
+      "q": 31
+     },
+     {
+      "N": 437,
+      "conflicts": 1,
+      "decisions": 3,
+      "p": 19,
+      "q": 23
+     },
+     {
+      "N": 667,
+      "conflicts": 0,
+      "decisions": 3,
+      "p": 23,
+      "q": 29
+     },
+     {
+      "N": 551,
+      "conflicts": 1,
+      "decisions": 5,
+      "p": 19,
+      "q": 29
+     }
+    ],
+    "clauses": 332,
+    "forward_bit_ands_k_squared": 25,
+    "full_adders": 15,
+    "half_adders": 5,
+    "k": 5,
+    "k_bit_primes_available": 5,
+    "max_conflicts": 8,
+    "mean_conflicts": 2.4667,
+    "median_conflicts": 1,
+    "median_decisions": 4,
+    "median_forced_steps_backward": 98,
+    "median_forced_steps_forward": 75,
+    "min_conflicts": 0,
+    "pairs_of_k_bit_primes_available": 15,
+    "products_solved": 15,
+    "variables": 75
+   },
+   {
+    "N_bit_length_max": 12,
+    "and_gates_total": 42,
+    "cases": [
+     {
+      "N": 2501,
+      "conflicts": 9,
+      "decisions": 11,
+      "p": 41,
+      "q": 61
+     },
+     {
+      "N": 2257,
+      "conflicts": 9,
+      "decisions": 11,
+      "p": 37,
+      "q": 61
+     },
+     {
+      "N": 1739,
+      "conflicts": 3,
+      "decisions": 5,
+      "p": 37,
+      "q": 47
+     },
+     {
+      "N": 2537,
+      "conflicts": 4,
+      "decisions": 7,
+      "p": 43,
+      "q": 59
+     },
+     {
+      "N": 1681,
+      "conflicts": 11,
+      "decisions": 15,
+      "p": 41,
+      "q": 41
+     },
+     {
+      "N": 3233,
+      "conflicts": 8,
+      "decisions": 11,
+      "p": 53,
+      "q": 61
+     },
+     {
+      "N": 2279,
+      "conflicts": 0,
+      "decisions": 4,
+      "p": 43,
+      "q": 53
+     },
+     {
+      "N": 3721,
+      "conflicts": 8,
+      "decisions": 11,
+      "p": 61,
+      "q": 61
+     },
+     {
+      "N": 2419,
+      "conflicts": 5,
+      "decisions": 7,
+      "p": 41,
+      "q": 59
+     },
+     {
+      "N": 2867,
+      "conflicts": 0,
+      "decisions": 4,
+      "p": 47,
+      "q": 61
+     },
+     {
+      "N": 2809,
+      "conflicts": 10,
+      "decisions": 11,
+      "p": 53,
+      "q": 53
+     },
+     {
+      "N": 1591,
+      "conflicts": 1,
+      "decisions": 4,
+      "p": 37,
+      "q": 43
+     },
+     {
+      "N": 2183,
+      "conflicts": 1,
+      "decisions": 4,
+      "p": 37,
+      "q": 59
+     },
+     {
+      "N": 2209,
+      "conflicts": 1,
+      "decisions": 4,
+      "p": 47,
+      "q": 47
+     },
+     {
+      "N": 3599,
+      "conflicts": 0,
+      "decisions": 4,
+      "p": 59,
+      "q": 61
+     },
+     {
+      "N": 2021,
+      "conflicts": 0,
+      "decisions": 3,
+      "p": 43,
+      "q": 47
+     },
+     {
+      "N": 1961,
+      "conflicts": 8,
+      "decisions": 11,
+      "p": 37,
+      "q": 53
+     },
+     {
+      "N": 1517,
+      "conflicts": 8,
+      "decisions": 10,
+      "p": 37,
+      "q": 41
+     },
+     {
+      "N": 2173,
+      "conflicts": 8,
+      "decisions": 10,
+      "p": 41,
+      "q": 53
+     },
+     {
+      "N": 1927,
+      "conflicts": 4,
+      "decisions": 6,
+      "p": 41,
+      "q": 47
+     },
+     {
+      "N": 3481,
+      "conflicts": 4,
+      "decisions": 7,
+      "p": 59,
+      "q": 59
+     },
+     {
+      "N": 2491,
+      "conflicts": 2,
+      "decisions": 5,
+      "p": 47,
+      "q": 53
+     },
+     {
+      "N": 2623,
+      "conflicts": 1,
+      "decisions": 4,
+      "p": 43,
+      "q": 61
+     },
+     {
+      "N": 2773,
+      "conflicts": 0,
+      "decisions": 4,
+      "p": 47,
+      "q": 59
+     },
+     {
+      "N": 1849,
+      "conflicts": 4,
+      "decisions": 6,
+      "p": 43,
+      "q": 43
+     }
+    ],
+    "clauses": 500,
+    "forward_bit_ands_k_squared": 36,
+    "full_adders": 24,
+    "half_adders": 6,
+    "k": 6,
+    "k_bit_primes_available": 7,
+    "max_conflicts": 11,
+    "mean_conflicts": 4.36,
+    "median_conflicts": 4,
+    "median_decisions": 6,
+    "median_forced_steps_backward": 243,
+    "median_forced_steps_forward": 108,
+    "min_conflicts": 0,
+    "pairs_of_k_bit_primes_available": 28,
+    "products_solved": 25,
+    "variables": 108
+   },
+   {
+    "N_bit_length_max": 14,
+    "and_gates_total": 56,
+    "cases": [
+     {
+      "N": 11227,
+      "conflicts": 2,
+      "decisions": 6,
+      "p": 103,
+      "q": 109
+     },
+     {
+      "N": 10403,
+      "conflicts": 6,
+      "decisions": 9,
+      "p": 101,
+      "q": 103
+     },
+     {
+      "N": 6767,
+      "conflicts": 5,
+      "decisions": 8,
+      "p": 67,
+      "q": 101
+     },
+     {
+      "N": 7663,
+      "conflicts": 12,
+      "decisions": 14,
+      "p": 79,
+      "q": 97
+     },
+     {
+      "N": 8633,
+      "conflicts": 22,
+      "decisions": 23,
+      "p": 89,
+      "q": 97
+     },
+     {
+      "N": 11881,
+      "conflicts": 18,
+      "decisions": 21,
+      "p": 109,
+      "q": 109
+     },
+     {
+      "N": 10379,
+      "conflicts": 14,
+      "decisions": 16,
+      "p": 97,
+      "q": 107
+     },
+     {
+      "N": 8249,
+      "conflicts": 22,
+      "decisions": 23,
+      "p": 73,
+      "q": 113
+     },
+     {
+      "N": 10573,
+      "conflicts": 21,
+      "decisions": 22,
+      "p": 97,
+      "q": 109
+     },
+     {
+      "N": 7169,
+      "conflicts": 9,
+      "decisions": 11,
+      "p": 67,
+      "q": 107
+     },
+     {
+      "N": 9379,
+      "conflicts": 12,
+      "decisions": 15,
+      "p": 83,
+      "q": 113
+     },
+     {
+      "N": 10541,
+      "conflicts": 5,
+      "decisions": 8,
+      "p": 83,
+      "q": 127
+     },
+     {
+      "N": 9271,
+      "conflicts": 11,
+      "decisions": 13,
+      "p": 73,
+      "q": 127
+     },
+     {
+      "N": 6319,
+      "conflicts": 8,
+      "decisions": 11,
+      "p": 71,
+      "q": 89
+     },
+     {
+      "N": 10807,
+      "conflicts": 2,
+      "decisions": 6,
+      "p": 101,
+      "q": 107
+     },
+     {
+      "N": 11663,
+      "conflicts": 2,
+      "decisions": 6,
+      "p": 107,
+      "q": 109
+     },
+     {
+      "N": 7031,
+      "conflicts": 8,
+      "decisions": 11,
+      "p": 79,
+      "q": 89
+     },
+     {
+      "N": 7171,
+      "conflicts": 4,
+      "decisions": 7,
+      "p": 71,
+      "q": 101
+     },
+     {
+      "N": 9701,
+      "conflicts": 16,
+      "decisions": 20,
+      "p": 89,
+      "q": 109
+     },
+     {
+      "N": 14351,
+      "conflicts": 12,
+      "decisions": 15,
+      "p": 113,
+      "q": 127
+     },
+     {
+      "N": 6887,
+      "conflicts": 11,
+      "decisions": 13,
+      "p": 71,
+      "q": 97
+     },
+     {
+      "N": 11021,
+      "conflicts": 2,
+      "decisions": 6,
+      "p": 103,
+      "q": 107
+     },
+     {
+      "N": 5767,
+      "conflicts": 9,
+      "decisions": 11,
+      "p": 73,
+      "q": 79
+     },
+     {
+      "N": 11449,
+      "conflicts": 10,
+      "decisions": 13,
+      "p": 107,
+      "q": 107
+     },
+     {
+      "N": 7811,
+      "conflicts": 8,
+      "decisions": 10,
+      "p": 73,
+      "q": 107
+     }
+    ],
+    "clauses": 702,
+    "forward_bit_ands_k_squared": 49,
+    "full_adders": 35,
+    "half_adders": 7,
+    "k": 7,
+    "k_bit_primes_available": 13,
+    "max_conflicts": 22,
+    "mean_conflicts": 10.04,
+    "median_conflicts": 9,
+    "median_decisions": 11,
+    "median_forced_steps_backward": 620,
+    "median_forced_steps_forward": 147,
+    "min_conflicts": 2,
+    "pairs_of_k_bit_primes_available": 91,
+    "products_solved": 25,
+    "variables": 147
+   },
+   {
+    "N_bit_length_max": 16,
+    "and_gates_total": 72,
+    "cases": [
+     {
+      "N": 39203,
+      "conflicts": 14,
+      "decisions": 17,
+      "p": 197,
+      "q": 199
+     },
+     {
+      "N": 24523,
+      "conflicts": 16,
+      "decisions": 19,
+      "p": 137,
+      "q": 179
+     },
+     {
+      "N": 39913,
+      "conflicts": 5,
+      "decisions": 9,
+      "p": 167,
+      "q": 239
+     },
+     {
+      "N": 43357,
+      "conflicts": 12,
+      "decisions": 16,
+      "p": 191,
+      "q": 227
+     },
+     {
+      "N": 31243,
+      "conflicts": 5,
+      "decisions": 9,
+      "p": 157,
+      "q": 199
+     },
+     {
+      "N": 55973,
+      "conflicts": 0,
+      "decisions": 6,
+      "p": 223,
+      "q": 251
+     },
+     {
+      "N": 44521,
+      "conflicts": 26,
+      "decisions": 29,
+      "p": 211,
+      "q": 211
+     },
+     {
+      "N": 32761,
+      "conflicts": 33,
+      "decisions": 36,
+      "p": 181,
+      "q": 181
+     },
+     {
+      "N": 41449,
+      "conflicts": 39,
+      "decisions": 43,
+      "p": 181,
+      "q": 229
+     },
+     {
+      "N": 44929,
+      "conflicts": 17,
+      "decisions": 21,
+      "p": 179,
+      "q": 251
+     },
+     {
+      "N": 32899,
+      "conflicts": 14,
+      "decisions": 17,
+      "p": 167,
+      "q": 197
+     },
+     {
+      "N": 54289,
+      "conflicts": 49,
+      "decisions": 51,
+      "p": 233,
+      "q": 233
+     },
+     {
+      "N": 39407,
+      "conflicts": 1,
+      "decisions": 6,
+      "p": 157,
+      "q": 251
+     },
+     {
+      "N": 30997,
+      "conflicts": 5,
+      "decisions": 8,
+      "p": 139,
+      "q": 223
+     },
+     {
+      "N": 33673,
+      "conflicts": 3,
+      "decisions": 7,
+      "p": 151,
+      "q": 223
+     },
+     {
+      "N": 46367,
+      "conflicts": 18,
+      "decisions": 22,
+      "p": 199,
+      "q": 233
+     },
+     {
+      "N": 31921,
+      "conflicts": 48,
+      "decisions": 50,
+      "p": 137,
+      "q": 233
+     },
+     {
+      "N": 55687,
+      "conflicts": 20,
+      "decisions": 24,
+      "p": 233,
+      "q": 239
+     },
+     {
+      "N": 36089,
+      "conflicts": 1,
+      "decisions": 6,
+      "p": 151,
+      "q": 239
+     },
+     {
+      "N": 38809,
+      "conflicts": 46,
+      "decisions": 47,
+      "p": 197,
+      "q": 197
+     },
+     {
+      "N": 24797,
+      "conflicts": 30,
+      "decisions": 33,
+      "p": 137,
+      "q": 181
+     },
+     {
+      "N": 36349,
+      "conflicts": 13,
+      "decisions": 16,
+      "p": 163,
+      "q": 223
+     },
+     {
+      "N": 31553,
+      "conflicts": 19,
+      "decisions": 22,
+      "p": 139,
+      "q": 227
+     },
+     {
+      "N": 29893,
+      "conflicts": 7,
+      "decisions": 11,
+      "p": 167,
+      "q": 179
+     },
+     {
+      "N": 26827,
+      "conflicts": 25,
+      "decisions": 26,
+      "p": 139,
+      "q": 193
+     }
+    ],
+    "clauses": 938,
+    "forward_bit_ands_k_squared": 64,
+    "full_adders": 48,
+    "half_adders": 8,
+    "k": 8,
+    "k_bit_primes_available": 23,
+    "max_conflicts": 49,
+    "mean_conflicts": 18.64,
+    "median_conflicts": 16,
+    "median_decisions": 19,
+    "median_forced_steps_backward": 1041,
+    "median_forced_steps_forward": 192,
+    "min_conflicts": 0,
+    "pairs_of_k_bit_primes_available": 276,
+    "products_solved": 25,
+    "variables": 192
+   },
+   {
+    "N_bit_length_max": 18,
+    "and_gates_total": 90,
+    "cases": [
+     {
+      "N": 72731,
+      "conflicts": 53,
+      "decisions": 54,
+      "p": 257,
+      "q": 283
+     },
+     {
+      "N": 171371,
+      "conflicts": 42,
+      "decisions": 46,
+      "p": 409,
+      "q": 419
+     },
+     {
+      "N": 99457,
+      "conflicts": 10,
+      "decisions": 14,
+      "p": 271,
+      "q": 367
+     },
+     {
+      "N": 141367,
+      "conflicts": 1,
+      "decisions": 7,
+      "p": 373,
+      "q": 379
+     },
+     {
+      "N": 171911,
+      "conflicts": 57,
+      "decisions": 60,
+      "p": 353,
+      "q": 487
+     },
+     {
+      "N": 104927,
+      "conflicts": 10,
+      "decisions": 14,
+      "p": 317,
+      "q": 331
+     },
+     {
+      "N": 177329,
+      "conflicts": 4,
+      "decisions": 10,
+      "p": 383,
+      "q": 463
+     },
+     {
+      "N": 112823,
+      "conflicts": 56,
+      "decisions": 57,
+      "p": 257,
+      "q": 439
+     },
+     {
+      "N": 131093,
+      "conflicts": 82,
+      "decisions": 85,
+      "p": 337,
+      "q": 389
+     },
+     {
+      "N": 118477,
+      "conflicts": 80,
+      "decisions": 81,
+      "p": 257,
+      "q": 461
+     },
+     {
+      "N": 178667,
+      "conflicts": 17,
+      "decisions": 22,
+      "p": 373,
+      "q": 479
+     },
+     {
+      "N": 154421,
+      "conflicts": 19,
+      "decisions": 23,
+      "p": 307,
+      "q": 503
+     },
+     {
+      "N": 114091,
+      "conflicts": 21,
+      "decisions": 25,
+      "p": 271,
+      "q": 421
+     },
+     {
+      "N": 137843,
+      "conflicts": 58,
+      "decisions": 61,
+      "p": 307,
+      "q": 449
+     },
+     {
+      "N": 77837,
+      "conflicts": 62,
+      "decisions": 65,
+      "p": 277,
+      "q": 281
+     },
+     {
+      "N": 147431,
+      "conflicts": 14,
+      "decisions": 18,
+      "p": 379,
+      "q": 389
+     },
+     {
+      "N": 107753,
+      "conflicts": 75,
+      "decisions": 78,
+      "p": 277,
+      "q": 389
+     },
+     {
+      "N": 110213,
+      "conflicts": 14,
+      "decisions": 19,
+      "p": 307,
+      "q": 359
+     },
+     {
+      "N": 170171,
+      "conflicts": 58,
+      "decisions": 61,
+      "p": 379,
+      "q": 449
+     },
+     {
+      "N": 256027,
+      "conflicts": 0,
+      "decisions": 7,
+      "p": 503,
+      "q": 509
+     },
+     {
+      "N": 221057,
+      "conflicts": 32,
+      "decisions": 38,
+      "p": 443,
+      "q": 499
+     },
+     {
+      "N": 78899,
+      "conflicts": 53,
+      "decisions": 54,
+      "p": 257,
+      "q": 307
+     },
+     {
+      "N": 131557,
+      "conflicts": 90,
+      "decisions": 92,
+      "p": 293,
+      "q": 449
+     },
+     {
+      "N": 85907,
+      "conflicts": 6,
+      "decisions": 10,
+      "p": 271,
+      "q": 317
+     },
+     {
+      "N": 120019,
+      "conflicts": 57,
+      "decisions": 58,
+      "p": 257,
+      "q": 467
+     }
+    ],
+    "clauses": 1208,
+    "forward_bit_ands_k_squared": 81,
+    "full_adders": 63,
+    "half_adders": 9,
+    "k": 9,
+    "k_bit_primes_available": 43,
+    "max_conflicts": 90,
+    "mean_conflicts": 38.84,
+    "median_conflicts": 42,
+    "median_decisions": 46,
+    "median_forced_steps_backward": 2817,
+    "median_forced_steps_forward": 243,
+    "min_conflicts": 0,
+    "pairs_of_k_bit_primes_available": 946,
+    "products_solved": 25,
+    "variables": 243
+   },
+   {
+    "N_bit_length_max": 20,
+    "and_gates_total": 110,
+    "cases": [
+     {
+      "N": 603241,
+      "conflicts": 26,
+      "decisions": 31,
+      "p": 719,
+      "q": 839
+     },
+     {
+      "N": 391973,
+      "conflicts": 147,
+      "decisions": 151,
+      "p": 593,
+      "q": 661
+     },
+     {
+      "N": 422777,
+      "conflicts": 73,
+      "decisions": 78,
+      "p": 619,
+      "q": 683
+     },
+     {
+      "N": 639187,
+      "conflicts": 41,
+      "decisions": 46,
+      "p": 661,
+      "q": 967
+     },
+     {
+      "N": 484391,
+      "conflicts": 30,
+      "decisions": 35,
+      "p": 691,
+      "q": 701
+     },
+     {
+      "N": 554441,
+      "conflicts": 73,
+      "decisions": 78,
+      "p": 571,
+      "q": 971
+     },
+     {
+      "N": 500771,
+      "conflicts": 74,
+      "decisions": 78,
+      "p": 619,
+      "q": 809
+     },
+     {
+      "N": 376781,
+      "conflicts": 165,
+      "decisions": 167,
+      "p": 577,
+      "q": 653
+     },
+     {
+      "N": 550019,
+      "conflicts": 80,
+      "decisions": 85,
+      "p": 587,
+      "q": 937
+     },
+     {
+      "N": 549881,
+      "conflicts": 199,
+      "decisions": 201,
+      "p": 577,
+      "q": 953
+     },
+     {
+      "N": 492773,
+      "conflicts": 2,
+      "decisions": 8,
+      "p": 571,
+      "q": 863
+     },
+     {
+      "N": 755927,
+      "conflicts": 124,
+      "decisions": 126,
+      "p": 769,
+      "q": 983
+     },
+     {
+      "N": 709493,
+      "conflicts": 145,
+      "decisions": 149,
+      "p": 809,
+      "q": 877
+     },
+     {
+      "N": 530003,
+      "conflicts": 83,
+      "decisions": 87,
+      "p": 617,
+      "q": 859
+     },
+     {
+      "N": 867989,
+      "conflicts": 32,
+      "decisions": 39,
+      "p": 883,
+      "q": 983
+     }
+    ],
+    "clauses": 1512,
+    "forward_bit_ands_k_squared": 100,
+    "full_adders": 80,
+    "half_adders": 10,
+    "k": 10,
+    "k_bit_primes_available": 75,
+    "max_conflicts": 199,
+    "mean_conflicts": 86.2667,
+    "median_conflicts": 74,
+    "median_decisions": 78,
+    "median_forced_steps_backward": 5907,
+    "median_forced_steps_forward": 300,
+    "min_conflicts": 2,
+    "pairs_of_k_bit_primes_available": 2850,
+    "products_solved": 15,
+    "variables": 300
+   },
+   {
+    "N_bit_length_max": 22,
+    "and_gates_total": 132,
+    "cases": [
+     {
+      "N": 2184383,
+      "conflicts": 163,
+      "decisions": 168,
+      "p": 1193,
+      "q": 1831
+     },
+     {
+      "N": 1857061,
+      "conflicts": 60,
+      "decisions": 65,
+      "p": 1063,
+      "q": 1747
+     },
+     {
+      "N": 2333077,
+      "conflicts": 32,
+      "decisions": 39,
+      "p": 1151,
+      "q": 2027
+     },
+     {
+      "N": 2066387,
+      "conflicts": 34,
+      "decisions": 40,
+      "p": 1087,
+      "q": 1901
+     },
+     {
+      "N": 2745649,
+      "conflicts": 382,
+      "decisions": 387,
+      "p": 1657,
+      "q": 1657
+     },
+     {
+      "N": 1439159,
+      "conflicts": 77,
+      "decisions": 81,
+      "p": 1171,
+      "q": 1229
+     },
+     {
+      "N": 2650121,
+      "conflicts": 143,
+      "decisions": 149,
+      "p": 1483,
+      "q": 1787
+     },
+     {
+      "N": 2303201,
+      "conflicts": 49,
+      "decisions": 55,
+      "p": 1231,
+      "q": 1871
+     },
+     {
+      "N": 1834471,
+      "conflicts": 17,
+      "decisions": 24,
+      "p": 1237,
+      "q": 1483
+     },
+     {
+      "N": 2153003,
+      "conflicts": 132,
+      "decisions": 137,
+      "p": 1129,
+      "q": 1907
+     },
+     {
+      "N": 2591957,
+      "conflicts": 335,
+      "decisions": 338,
+      "p": 1553,
+      "q": 1669
+     },
+     {
+      "N": 3160639,
+      "conflicts": 213,
+      "decisions": 219,
+      "p": 1567,
+      "q": 2017
+     },
+     {
+      "N": 1763743,
+      "conflicts": 39,
+      "decisions": 44,
+      "p": 1117,
+      "q": 1579
+     },
+     {
+      "N": 2933057,
+      "conflicts": 164,
+      "decisions": 169,
+      "p": 1571,
+      "q": 1867
+     },
+     {
+      "N": 1533677,
+      "conflicts": 285,
+      "decisions": 289,
+      "p": 1201,
+      "q": 1277
+     }
+    ],
+    "clauses": 1850,
+    "forward_bit_ands_k_squared": 121,
+    "full_adders": 99,
+    "half_adders": 11,
+    "k": 11,
+    "k_bit_primes_available": 137,
+    "max_conflicts": 382,
+    "mean_conflicts": 141.6667,
+    "median_conflicts": 132,
+    "median_decisions": 137,
+    "median_forced_steps_backward": 10772,
+    "median_forced_steps_forward": 363,
+    "min_conflicts": 17,
+    "pairs_of_k_bit_primes_available": 9453,
+    "products_solved": 15,
+    "variables": 363
+   },
+   {
+    "N_bit_length_max": 24,
+    "and_gates_total": 156,
+    "cases": [
+     {
+      "N": 4925147,
+      "conflicts": 218,
+      "decisions": 221,
+      "p": 2053,
+      "q": 2399
+     },
+     {
+      "N": 11143843,
+      "conflicts": 389,
+      "decisions": 396,
+      "p": 2963,
+      "q": 3761
+     },
+     {
+      "N": 12214927,
+      "conflicts": 303,
+      "decisions": 311,
+      "p": 2999,
+      "q": 4073
+     },
+     {
+      "N": 8528263,
+      "conflicts": 89,
+      "decisions": 94,
+      "p": 2341,
+      "q": 3643
+     },
+     {
+      "N": 7555913,
+      "conflicts": 744,
+      "decisions": 747,
+      "p": 2089,
+      "q": 3617
+     },
+     {
+      "N": 4942307,
+      "conflicts": 415,
+      "decisions": 417,
+      "p": 2113,
+      "q": 2339
+     },
+     {
+      "N": 8247677,
+      "conflicts": 200,
+      "decisions": 206,
+      "p": 2111,
+      "q": 3907
+     }
+    ],
+    "clauses": 2222,
+    "forward_bit_ands_k_squared": 144,
+    "full_adders": 120,
+    "half_adders": 12,
+    "k": 12,
+    "k_bit_primes_available": 255,
+    "max_conflicts": 744,
+    "mean_conflicts": 336.8571,
+    "median_conflicts": 303,
+    "median_decisions": 311,
+    "median_forced_steps_backward": 26198,
+    "median_forced_steps_forward": 432,
+    "min_conflicts": 89,
+    "pairs_of_k_bit_primes_available": 32640,
+    "products_solved": 7,
+    "variables": 432
+   }
+  ],
+  "seed": 20261126
+ },
+ "experiment": "e11_factoring_as_sat",
+ "question": "When factoring a product of two k-bit primes is written as a SAT puzzle, how fast do the solver's dead ends grow with k compared with the k*k steps of multiplying?"
+}

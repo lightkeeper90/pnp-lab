@@ -1,0 +1,88 @@
+{
+ "branch": "proof-theory",
+ "data": {
+  "rows": [
+   {
+    "clauses": 9,
+    "conflict_growth_from_previous": null,
+    "conflicts": 2,
+    "decisions": 1,
+    "holes": 2,
+    "nodes": 3,
+    "pigeons": 3,
+    "variables": 6
+   },
+   {
+    "clauses": 22,
+    "conflict_growth_from_previous": 4.5,
+    "conflicts": 9,
+    "decisions": 8,
+    "holes": 3,
+    "nodes": 17,
+    "pigeons": 4,
+    "variables": 12
+   },
+   {
+    "clauses": 45,
+    "conflict_growth_from_previous": 5.7778,
+    "conflicts": 52,
+    "decisions": 51,
+    "holes": 4,
+    "nodes": 103,
+    "pigeons": 5,
+    "variables": 20
+   },
+   {
+    "clauses": 81,
+    "conflict_growth_from_previous": 7.2115,
+    "conflicts": 375,
+    "decisions": 374,
+    "holes": 5,
+    "nodes": 749,
+    "pigeons": 6,
+    "variables": 30
+   },
+   {
+    "clauses": 133,
+    "conflict_growth_from_previous": 8.656,
+    "conflicts": 3246,
+    "decisions": 3245,
+    "holes": 6,
+    "nodes": 6491,
+    "pigeons": 7,
+    "variables": 42
+   },
+   {
+    "clauses": 204,
+    "conflict_growth_from_previous": 10.0989,
+    "conflicts": 32781,
+    "decisions": 32780,
+    "holes": 7,
+    "nodes": 65561,
+    "pigeons": 8,
+    "variables": 56
+   },
+   {
+    "clauses": 297,
+    "conflict_growth_from_previous": 11.5416,
+    "conflicts": 378344,
+    "decisions": 378343,
+    "holes": 8,
+    "nodes": 756687,
+    "pigeons": 9,
+    "variables": 72
+   }
+  ],
+  "sizes": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ]
+ },
+ "experiment": "e02_pigeonhole",
+ "question": "How fast do the dead ends of a textbook solver grow on the pigeonhole formulas (n+1 pigeons, n holes)?"
+}

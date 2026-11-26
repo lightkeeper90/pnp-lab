@@ -1,0 +1,209 @@
+{
+ "branch": "algebra",
+ "data": {
+  "entries": "integers from -2 to 2",
+  "rows": [
+   {
+    "determinant_bareiss_mult_and_div": 3,
+    "first_matrix": {
+     "determinant": -2,
+     "permanent": 2
+    },
+    "full_sum_multiplications": 2,
+    "matrices": 5,
+    "n": 2,
+    "n_cubed": 8,
+    "n_factorial": 2,
+    "n_times_2_to_n": 8,
+    "permanent_ryser_additions": 9,
+    "permanent_ryser_multiplications": 3,
+    "ryser_mults_over_bareiss_ops": 1.0
+   },
+   {
+    "determinant_bareiss_mult_and_div": 15,
+    "first_matrix": {
+     "determinant": 1,
+     "permanent": -3
+    },
+    "full_sum_multiplications": 12,
+    "matrices": 5,
+    "n": 3,
+    "n_cubed": 27,
+    "n_factorial": 6,
+    "n_times_2_to_n": 24,
+    "permanent_ryser_additions": 28,
+    "permanent_ryser_multiplications": 14,
+    "ryser_mults_over_bareiss_ops": 0.9333
+   },
+   {
+    "determinant_bareiss_mult_and_div": 42,
+    "first_matrix": {
+     "determinant": 20,
+     "permanent": 12
+    },
+    "full_sum_multiplications": 72,
+    "matrices": 5,
+    "n": 4,
+    "n_cubed": 64,
+    "n_factorial": 24,
+    "n_times_2_to_n": 64,
+    "permanent_ryser_additions": 75,
+    "permanent_ryser_multiplications": 45,
+    "ryser_mults_over_bareiss_ops": 1.0714
+   },
+   {
+    "determinant_bareiss_mult_and_div": 90,
+    "first_matrix": {
+     "determinant": 3,
+     "permanent": 87
+    },
+    "full_sum_multiplications": 480,
+    "matrices": 5,
+    "n": 5,
+    "n_cubed": 125,
+    "n_factorial": 120,
+    "n_times_2_to_n": 160,
+    "permanent_ryser_additions": 186,
+    "permanent_ryser_multiplications": 124,
+    "ryser_mults_over_bareiss_ops": 1.3778
+   },
+   {
+    "determinant_bareiss_mult_and_div": 165,
+    "first_matrix": {
+     "determinant": 206,
+     "permanent": 78
+    },
+    "full_sum_multiplications": 3600,
+    "matrices": 5,
+    "n": 6,
+    "n_cubed": 216,
+    "n_factorial": 720,
+    "n_times_2_to_n": 384,
+    "permanent_ryser_additions": 441,
+    "permanent_ryser_multiplications": 315,
+    "ryser_mults_over_bareiss_ops": 1.9091
+   },
+   {
+    "determinant_bareiss_mult_and_div": 273,
+    "first_matrix": {
+     "determinant": -33,
+     "permanent": -483
+    },
+    "full_sum_multiplications": 30240,
+    "matrices": 5,
+    "n": 7,
+    "n_cubed": 343,
+    "n_factorial": 5040,
+    "n_times_2_to_n": 896,
+    "permanent_ryser_additions": 1016,
+    "permanent_ryser_multiplications": 762,
+    "ryser_mults_over_bareiss_ops": 2.7912
+   },
+   {
+    "determinant_bareiss_mult_and_div": 420,
+    "first_matrix": {
+     "determinant": -4296,
+     "permanent": 40
+    },
+    "full_sum_multiplications": null,
+    "matrices": 5,
+    "n": 8,
+    "n_cubed": 512,
+    "n_factorial": 40320,
+    "n_times_2_to_n": 2048,
+    "permanent_ryser_additions": 2295,
+    "permanent_ryser_multiplications": 1785,
+    "ryser_mults_over_bareiss_ops": 4.25
+   },
+   {
+    "determinant_bareiss_mult_and_div": 612,
+    "first_matrix": {
+     "determinant": -10116,
+     "permanent": 18756
+    },
+    "full_sum_multiplications": null,
+    "matrices": 5,
+    "n": 9,
+    "n_cubed": 729,
+    "n_factorial": 362880,
+    "n_times_2_to_n": 4608,
+    "permanent_ryser_additions": 5110,
+    "permanent_ryser_multiplications": 4088,
+    "ryser_mults_over_bareiss_ops": 6.6797
+   },
+   {
+    "determinant_bareiss_mult_and_div": 855,
+    "first_matrix": {
+     "determinant": 62160,
+     "permanent": -6440
+    },
+    "full_sum_multiplications": null,
+    "matrices": 5,
+    "n": 10,
+    "n_cubed": 1000,
+    "n_factorial": 3628800,
+    "n_times_2_to_n": 10240,
+    "permanent_ryser_additions": 11253,
+    "permanent_ryser_multiplications": 9207,
+    "ryser_mults_over_bareiss_ops": 10.7684
+   },
+   {
+    "determinant_bareiss_mult_and_div": 1155,
+    "first_matrix": {
+     "determinant": -217432,
+     "permanent": -237446
+    },
+    "full_sum_multiplications": null,
+    "matrices": 5,
+    "n": 11,
+    "n_cubed": 1331,
+    "n_factorial": 39916800,
+    "n_times_2_to_n": 22528,
+    "permanent_ryser_additions": 24564,
+    "permanent_ryser_multiplications": 20470,
+    "ryser_mults_over_bareiss_ops": 17.7229
+   },
+   {
+    "determinant_bareiss_mult_and_div": 1518,
+    "first_matrix": {
+     "determinant": 155612,
+     "permanent": 8835608
+    },
+    "full_sum_multiplications": null,
+    "matrices": 5,
+    "n": 12,
+    "n_cubed": 1728,
+    "n_factorial": 479001600,
+    "n_times_2_to_n": 49152,
+    "permanent_ryser_additions": 53235,
+    "permanent_ryser_multiplications": 45045,
+    "ryser_mults_over_bareiss_ops": 29.6739
+   }
+  ],
+  "seed": 20261126,
+  "sign_flip_patterns": [
+   {
+    "confirmed_with_random_matrices": true,
+    "n": 2,
+    "patterns_that_work": 4,
+    "patterns_tried": 16
+   },
+   {
+    "confirmed_with_random_matrices": true,
+    "n": 3,
+    "patterns_that_work": 0,
+    "patterns_tried": 512
+   },
+   {
+    "confirmed_with_random_matrices": false,
+    "n": 4,
+    "patterns_that_work": 0,
+    "patterns_tried": 65536
+   }
+  ],
+  "two_by_two_identity_checked": 10000,
+  "two_by_two_identity_failures": 0
+ },
+ "experiment": "e10_permanent_vs_determinant",
+ "question": "How do the operation counts of the determinant (elimination) and the permanent (Ryser's formula) grow with the matrix size?"
+}

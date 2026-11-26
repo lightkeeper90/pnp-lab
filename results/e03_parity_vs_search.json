@@ -1,0 +1,305 @@
+{
+ "branch": "algebra",
+ "data": {
+  "growth_per_doubling": [
+   {
+    "n_from": 10,
+    "n_to": 20,
+    "ratio": 0.9,
+    "row_operations_times": 3.3043,
+    "search_conflicts_times": 1.0
+   },
+   {
+    "n_from": 20,
+    "n_to": 40,
+    "ratio": 0.9,
+    "row_operations_times": 3.2895,
+    "search_conflicts_times": 2.0
+   },
+   {
+    "n_from": 40,
+    "n_to": 80,
+    "ratio": 0.9,
+    "row_operations_times": 2.936,
+    "search_conflicts_times": 3.3333
+   },
+   {
+    "n_from": 80,
+    "n_to": 160,
+    "ratio": 0.9,
+    "row_operations_times": 3.3106,
+    "search_conflicts_times": 16.8
+   },
+   {
+    "n_from": 10,
+    "n_to": 20,
+    "ratio": 1.0,
+    "row_operations_times": 3.8333,
+    "search_conflicts_times": 2.0
+   },
+   {
+    "n_from": 20,
+    "n_to": 40,
+    "ratio": 1.0,
+    "row_operations_times": 3.5,
+    "search_conflicts_times": 1.0
+   },
+   {
+    "n_from": 40,
+    "n_to": 80,
+    "ratio": 1.0,
+    "row_operations_times": 2.9193,
+    "search_conflicts_times": 8.0
+   },
+   {
+    "n_from": 80,
+    "n_to": 160,
+    "ratio": 1.0,
+    "row_operations_times": 3.2074,
+    "search_conflicts_times": 8.0
+   },
+   {
+    "n_from": 10,
+    "n_to": 20,
+    "ratio": 1.1,
+    "row_operations_times": 2.7895,
+    "search_conflicts_times": 1.0
+   },
+   {
+    "n_from": 20,
+    "n_to": 40,
+    "ratio": 1.1,
+    "row_operations_times": 3.2736,
+    "search_conflicts_times": 2.0
+   },
+   {
+    "n_from": 40,
+    "n_to": 80,
+    "ratio": 1.1,
+    "row_operations_times": 3.2363,
+    "search_conflicts_times": 4.0
+   },
+   {
+    "n_from": 80,
+    "n_to": 160,
+    "ratio": 1.1,
+    "row_operations_times": 3.0196,
+    "search_conflicts_times": 8.0
+   }
+  ],
+  "max_decisions": 1500,
+  "ratios": [
+   0.9,
+   1.0,
+   1.1
+  ],
+  "rows": [
+   {
+    "equations": 9,
+    "max_row_operations": 36,
+    "max_search_conflicts_in_finished_runs": 8,
+    "median_row_operations": 23,
+    "median_search_conflicts": 3,
+    "median_search_decisions": 3,
+    "n": 10,
+    "ratio": 0.9,
+    "search_budget_hits": 0,
+    "solvable": 8,
+    "trials": 15
+   },
+   {
+    "equations": 10,
+    "max_row_operations": 39,
+    "max_search_conflicts_in_finished_runs": 8,
+    "median_row_operations": 24,
+    "median_search_conflicts": 4,
+    "median_search_decisions": 3,
+    "n": 10,
+    "ratio": 1.0,
+    "search_budget_hits": 0,
+    "solvable": 7,
+    "trials": 15
+   },
+   {
+    "equations": 11,
+    "max_row_operations": 53,
+    "max_search_conflicts_in_finished_runs": 4,
+    "median_row_operations": 38,
+    "median_search_conflicts": 4,
+    "median_search_decisions": 3,
+    "n": 10,
+    "ratio": 1.1,
+    "search_budget_hits": 0,
+    "solvable": 5,
+    "trials": 15
+   },
+   {
+    "equations": 18,
+    "max_row_operations": 110,
+    "max_search_conflicts_in_finished_runs": 20,
+    "median_row_operations": 76,
+    "median_search_conflicts": 3,
+    "median_search_decisions": 5,
+    "n": 20,
+    "ratio": 0.9,
+    "search_budget_hits": 0,
+    "solvable": 9,
+    "trials": 15
+   },
+   {
+    "equations": 20,
+    "max_row_operations": 122,
+    "max_search_conflicts_in_finished_runs": 12,
+    "median_row_operations": 92,
+    "median_search_conflicts": 8,
+    "median_search_decisions": 7,
+    "n": 20,
+    "ratio": 1.0,
+    "search_budget_hits": 0,
+    "solvable": 3,
+    "trials": 15
+   },
+   {
+    "equations": 22,
+    "max_row_operations": 144,
+    "max_search_conflicts_in_finished_runs": 16,
+    "median_row_operations": 106,
+    "median_search_conflicts": 4,
+    "median_search_decisions": 3,
+    "n": 20,
+    "ratio": 1.1,
+    "search_budget_hits": 0,
+    "solvable": 3,
+    "trials": 15
+   },
+   {
+    "equations": 36,
+    "max_row_operations": 301,
+    "max_search_conflicts_in_finished_runs": 32,
+    "median_row_operations": 250,
+    "median_search_conflicts": 6,
+    "median_search_decisions": 8,
+    "n": 40,
+    "ratio": 0.9,
+    "search_budget_hits": 0,
+    "solvable": 10,
+    "trials": 15
+   },
+   {
+    "equations": 40,
+    "max_row_operations": 361,
+    "max_search_conflicts_in_finished_runs": 32,
+    "median_row_operations": 322,
+    "median_search_conflicts": 8,
+    "median_search_decisions": 9,
+    "n": 40,
+    "ratio": 1.0,
+    "search_budget_hits": 0,
+    "solvable": 4,
+    "trials": 15
+   },
+   {
+    "equations": 44,
+    "max_row_operations": 408,
+    "max_search_conflicts_in_finished_runs": 17,
+    "median_row_operations": 347,
+    "median_search_conflicts": 8,
+    "median_search_decisions": 7,
+    "n": 40,
+    "ratio": 1.1,
+    "search_budget_hits": 0,
+    "solvable": 0,
+    "trials": 15
+   },
+   {
+    "equations": 72,
+    "max_row_operations": 909,
+    "max_search_conflicts_in_finished_runs": 194,
+    "median_row_operations": 734,
+    "median_search_conflicts": 20,
+    "median_search_decisions": 26,
+    "n": 80,
+    "ratio": 0.9,
+    "search_budget_hits": 0,
+    "solvable": 13,
+    "trials": 15
+   },
+   {
+    "equations": 80,
+    "max_row_operations": 1119,
+    "max_search_conflicts_in_finished_runs": 512,
+    "median_row_operations": 940,
+    "median_search_conflicts": 64,
+    "median_search_decisions": 63,
+    "n": 80,
+    "ratio": 1.0,
+    "search_budget_hits": 0,
+    "solvable": 2,
+    "trials": 15
+   },
+   {
+    "equations": 88,
+    "max_row_operations": 1313,
+    "max_search_conflicts_in_finished_runs": 128,
+    "median_row_operations": 1123,
+    "median_search_conflicts": 32,
+    "median_search_decisions": 31,
+    "n": 80,
+    "ratio": 1.1,
+    "search_budget_hits": 0,
+    "solvable": 0,
+    "trials": 15
+   },
+   {
+    "equations": 144,
+    "max_row_operations": 3430,
+    "max_search_conflicts_in_finished_runs": 1152,
+    "median_row_operations": 2430,
+    "median_search_conflicts": 336,
+    "median_search_decisions": 347,
+    "n": 160,
+    "ratio": 0.9,
+    "search_budget_hits": 3,
+    "solvable": 11,
+    "trials": 15
+   },
+   {
+    "equations": 160,
+    "max_row_operations": 3671,
+    "max_search_conflicts_in_finished_runs": 1024,
+    "median_row_operations": 3015,
+    "median_search_conflicts": 512,
+    "median_search_decisions": 511,
+    "n": 160,
+    "ratio": 1.0,
+    "search_budget_hits": 3,
+    "solvable": 0,
+    "trials": 15
+   },
+   {
+    "equations": 176,
+    "max_row_operations": 3809,
+    "max_search_conflicts_in_finished_runs": 1024,
+    "median_row_operations": 3391,
+    "median_search_conflicts": 256,
+    "median_search_decisions": 255,
+    "n": 160,
+    "ratio": 1.1,
+    "search_budget_hits": 2,
+    "solvable": 0,
+    "trials": 15
+   }
+  ],
+  "seed": 20261126,
+  "sizes": [
+   10,
+   20,
+   40,
+   80,
+   160
+  ],
+  "total_search_budget_hits": 8
+ },
+ "experiment": "e03_parity_vs_search",
+ "question": "On random 3-variable parity (XOR) puzzles, how does the work of Gaussian elimination compare with the dead ends of a search solver?"
+}

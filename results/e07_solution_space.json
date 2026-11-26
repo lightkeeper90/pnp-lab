@@ -1,0 +1,237 @@
+{
+ "branch": "information-physics",
+ "data": {
+  "frozen": [
+   {
+    "mean_fraction_frozen_variables": 0.0,
+    "n": 16,
+    "ratio": 1.0,
+    "satisfiable": 200
+   },
+   {
+    "mean_fraction_frozen_variables": 0.0009,
+    "n": 16,
+    "ratio": 2.0,
+    "satisfiable": 200
+   },
+   {
+    "mean_fraction_frozen_variables": 0.0634,
+    "n": 16,
+    "ratio": 3.0,
+    "satisfiable": 200
+   },
+   {
+    "mean_fraction_frozen_variables": 0.262,
+    "n": 16,
+    "ratio": 3.5,
+    "satisfiable": 198
+   },
+   {
+    "mean_fraction_frozen_variables": 0.4845,
+    "n": 16,
+    "ratio": 4.0,
+    "satisfiable": 161
+   },
+   {
+    "mean_fraction_frozen_variables": 0.5482,
+    "n": 16,
+    "ratio": 4.25,
+    "satisfiable": 144
+   },
+   {
+    "mean_fraction_frozen_variables": 0.6554,
+    "n": 16,
+    "ratio": 4.5,
+    "satisfiable": 111
+   },
+   {
+    "mean_fraction_frozen_variables": 0.8438,
+    "n": 16,
+    "ratio": 5.0,
+    "satisfiable": 70
+   }
+  ],
+  "instances_cross_checked_with_brute_count": 336,
+  "rows": [
+   {
+    "clauses": 16,
+    "first_moment_prediction": 0.8074,
+    "fraction_satisfiable": 1.0,
+    "log2_of_mean_solutions_per_variable_all": 0.8078,
+    "mean_log2_solutions_per_variable_sat_only": 0.8062,
+    "n": 16,
+    "ratio": 1.0,
+    "satisfiable": 200,
+    "trials": 200
+   },
+   {
+    "clauses": 32,
+    "first_moment_prediction": 0.6147,
+    "fraction_satisfiable": 1.0,
+    "log2_of_mean_solutions_per_variable_all": 0.6145,
+    "mean_log2_solutions_per_variable_sat_only": 0.604,
+    "n": 16,
+    "ratio": 2.0,
+    "satisfiable": 200,
+    "trials": 200
+   },
+   {
+    "clauses": 48,
+    "first_moment_prediction": 0.4221,
+    "fraction_satisfiable": 1.0,
+    "log2_of_mean_solutions_per_variable_all": 0.4284,
+    "mean_log2_solutions_per_variable_sat_only": 0.4015,
+    "n": 16,
+    "ratio": 3.0,
+    "satisfiable": 200,
+    "trials": 200
+   },
+   {
+    "clauses": 56,
+    "first_moment_prediction": 0.3257,
+    "fraction_satisfiable": 0.99,
+    "log2_of_mean_solutions_per_variable_all": 0.3303,
+    "mean_log2_solutions_per_variable_sat_only": 0.2901,
+    "n": 16,
+    "ratio": 3.5,
+    "satisfiable": 198,
+    "trials": 200
+   },
+   {
+    "clauses": 64,
+    "first_moment_prediction": 0.2294,
+    "fraction_satisfiable": 0.805,
+    "log2_of_mean_solutions_per_variable_all": 0.2253,
+    "mean_log2_solutions_per_variable_sat_only": 0.2004,
+    "n": 16,
+    "ratio": 4.0,
+    "satisfiable": 161,
+    "trials": 200
+   },
+   {
+    "clauses": 68,
+    "first_moment_prediction": 0.1813,
+    "fraction_satisfiable": 0.72,
+    "log2_of_mean_solutions_per_variable_all": 0.1811,
+    "mean_log2_solutions_per_variable_sat_only": 0.1675,
+    "n": 16,
+    "ratio": 4.25,
+    "satisfiable": 144,
+    "trials": 200
+   },
+   {
+    "clauses": 72,
+    "first_moment_prediction": 0.1331,
+    "fraction_satisfiable": 0.555,
+    "log2_of_mean_solutions_per_variable_all": 0.1299,
+    "mean_log2_solutions_per_variable_sat_only": 0.1355,
+    "n": 16,
+    "ratio": 4.5,
+    "satisfiable": 111,
+    "trials": 200
+   },
+   {
+    "clauses": 80,
+    "first_moment_prediction": 0.0368,
+    "fraction_satisfiable": 0.35,
+    "log2_of_mean_solutions_per_variable_all": 0.0078,
+    "mean_log2_solutions_per_variable_sat_only": 0.0774,
+    "n": 16,
+    "ratio": 5.0,
+    "satisfiable": 70,
+    "trials": 200
+   },
+   {
+    "clauses": 20,
+    "first_moment_prediction": 0.8074,
+    "fraction_satisfiable": 1.0,
+    "log2_of_mean_solutions_per_variable_all": 0.8086,
+    "mean_log2_solutions_per_variable_sat_only": 0.8071,
+    "n": 20,
+    "ratio": 1.0,
+    "satisfiable": 200,
+    "trials": 200
+   },
+   {
+    "clauses": 40,
+    "first_moment_prediction": 0.6147,
+    "fraction_satisfiable": 1.0,
+    "log2_of_mean_solutions_per_variable_all": 0.6164,
+    "mean_log2_solutions_per_variable_sat_only": 0.6081,
+    "n": 20,
+    "ratio": 2.0,
+    "satisfiable": 200,
+    "trials": 200
+   },
+   {
+    "clauses": 60,
+    "first_moment_prediction": 0.4221,
+    "fraction_satisfiable": 1.0,
+    "log2_of_mean_solutions_per_variable_all": 0.4283,
+    "mean_log2_solutions_per_variable_sat_only": 0.4027,
+    "n": 20,
+    "ratio": 3.0,
+    "satisfiable": 200,
+    "trials": 200
+   },
+   {
+    "clauses": 70,
+    "first_moment_prediction": 0.3257,
+    "fraction_satisfiable": 0.975,
+    "log2_of_mean_solutions_per_variable_all": 0.3249,
+    "mean_log2_solutions_per_variable_sat_only": 0.2808,
+    "n": 20,
+    "ratio": 3.5,
+    "satisfiable": 195,
+    "trials": 200
+   },
+   {
+    "clauses": 80,
+    "first_moment_prediction": 0.2294,
+    "fraction_satisfiable": 0.85,
+    "log2_of_mean_solutions_per_variable_all": 0.2272,
+    "mean_log2_solutions_per_variable_sat_only": 0.1815,
+    "n": 20,
+    "ratio": 4.0,
+    "satisfiable": 170,
+    "trials": 200
+   },
+   {
+    "clauses": 85,
+    "first_moment_prediction": 0.1813,
+    "fraction_satisfiable": 0.77,
+    "log2_of_mean_solutions_per_variable_all": 0.1844,
+    "mean_log2_solutions_per_variable_sat_only": 0.1554,
+    "n": 20,
+    "ratio": 4.25,
+    "satisfiable": 154,
+    "trials": 200
+   },
+   {
+    "clauses": 90,
+    "first_moment_prediction": 0.1331,
+    "fraction_satisfiable": 0.545,
+    "log2_of_mean_solutions_per_variable_all": 0.1321,
+    "mean_log2_solutions_per_variable_sat_only": 0.1313,
+    "n": 20,
+    "ratio": 4.5,
+    "satisfiable": 109,
+    "trials": 200
+   },
+   {
+    "clauses": 100,
+    "first_moment_prediction": 0.0368,
+    "fraction_satisfiable": 0.215,
+    "log2_of_mean_solutions_per_variable_all": 0.0021,
+    "mean_log2_solutions_per_variable_sat_only": 0.0803,
+    "n": 20,
+    "ratio": 5.0,
+    "satisfiable": 43,
+    "trials": 200
+   }
+  ],
+  "seed": 20261126
+ },
+ "experiment": "e07_solution_space",
+ "question": "How does the number of solutions of random 3-SAT shrink as clauses are added, and how many variables are frozen across all solutions?"
+}

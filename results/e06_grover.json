@@ -1,0 +1,176 @@
+{
+ "branch": "quantum-computing",
+ "data": {
+  "growth_when_boxes_times_4": [
+   {
+    "classical_checks_ratio": 4.0,
+    "from_boxes": 16,
+    "grover_steps_ratio": 2.0,
+    "to_boxes": 64
+   },
+   {
+    "classical_checks_ratio": 4.0,
+    "from_boxes": 32,
+    "grover_steps_ratio": 2.0,
+    "to_boxes": 128
+   },
+   {
+    "classical_checks_ratio": 4.0,
+    "from_boxes": 64,
+    "grover_steps_ratio": 2.0,
+    "to_boxes": 256
+   },
+   {
+    "classical_checks_ratio": 4.0,
+    "from_boxes": 128,
+    "grover_steps_ratio": 2.125,
+    "to_boxes": 512
+   },
+   {
+    "classical_checks_ratio": 4.0,
+    "from_boxes": 256,
+    "grover_steps_ratio": 2.0833,
+    "to_boxes": 1024
+   },
+   {
+    "classical_checks_ratio": 4.0,
+    "from_boxes": 512,
+    "grover_steps_ratio": 2.0588,
+    "to_boxes": 2048
+   },
+   {
+    "classical_checks_ratio": 4.0,
+    "from_boxes": 1024,
+    "grover_steps_ratio": 2.0,
+    "to_boxes": 4096
+   },
+   {
+    "classical_checks_ratio": 4.0,
+    "from_boxes": 2048,
+    "grover_steps_ratio": 2.0286,
+    "to_boxes": 8192
+   },
+   {
+    "classical_checks_ratio": 4.0,
+    "from_boxes": 4096,
+    "grover_steps_ratio": 2.0,
+    "to_boxes": 16384
+   }
+  ],
+  "rows": [
+   {
+    "boxes": 16,
+    "classical_average_checks_n_over_2": 8,
+    "classical_over_grover": 2.6667,
+    "floor_pi_over_4_sqrt_n": 3,
+    "grover_steps_at_first_peak": 3,
+    "k": 4,
+    "marked_box": 2,
+    "peak_success_probability": 0.9613
+   },
+   {
+    "boxes": 32,
+    "classical_average_checks_n_over_2": 16,
+    "classical_over_grover": 4.0,
+    "floor_pi_over_4_sqrt_n": 4,
+    "grover_steps_at_first_peak": 4,
+    "k": 5,
+    "marked_box": 28,
+    "peak_success_probability": 0.9992
+   },
+   {
+    "boxes": 64,
+    "classical_average_checks_n_over_2": 32,
+    "classical_over_grover": 5.3333,
+    "floor_pi_over_4_sqrt_n": 6,
+    "grover_steps_at_first_peak": 6,
+    "k": 6,
+    "marked_box": 1,
+    "peak_success_probability": 0.9966
+   },
+   {
+    "boxes": 128,
+    "classical_average_checks_n_over_2": 64,
+    "classical_over_grover": 8.0,
+    "floor_pi_over_4_sqrt_n": 8,
+    "grover_steps_at_first_peak": 8,
+    "k": 7,
+    "marked_box": 81,
+    "peak_success_probability": 0.9956
+   },
+   {
+    "boxes": 256,
+    "classical_average_checks_n_over_2": 128,
+    "classical_over_grover": 10.6667,
+    "floor_pi_over_4_sqrt_n": 12,
+    "grover_steps_at_first_peak": 12,
+    "k": 8,
+    "marked_box": 217,
+    "peak_success_probability": 0.9999
+   },
+   {
+    "boxes": 512,
+    "classical_average_checks_n_over_2": 256,
+    "classical_over_grover": 15.0588,
+    "floor_pi_over_4_sqrt_n": 17,
+    "grover_steps_at_first_peak": 17,
+    "k": 9,
+    "marked_box": 415,
+    "peak_success_probability": 0.9994
+   },
+   {
+    "boxes": 1024,
+    "classical_average_checks_n_over_2": 512,
+    "classical_over_grover": 20.48,
+    "floor_pi_over_4_sqrt_n": 25,
+    "grover_steps_at_first_peak": 25,
+    "k": 10,
+    "marked_box": 319,
+    "peak_success_probability": 0.9995
+   },
+   {
+    "boxes": 2048,
+    "classical_average_checks_n_over_2": 1024,
+    "classical_over_grover": 29.2571,
+    "floor_pi_over_4_sqrt_n": 35,
+    "grover_steps_at_first_peak": 35,
+    "k": 11,
+    "marked_box": 1128,
+    "peak_success_probability": 1.0
+   },
+   {
+    "boxes": 4096,
+    "classical_average_checks_n_over_2": 2048,
+    "classical_over_grover": 40.96,
+    "floor_pi_over_4_sqrt_n": 50,
+    "grover_steps_at_first_peak": 50,
+    "k": 12,
+    "marked_box": 2829,
+    "peak_success_probability": 0.9999
+   },
+   {
+    "boxes": 8192,
+    "classical_average_checks_n_over_2": 4096,
+    "classical_over_grover": 57.6901,
+    "floor_pi_over_4_sqrt_n": 71,
+    "grover_steps_at_first_peak": 71,
+    "k": 13,
+    "marked_box": 622,
+    "peak_success_probability": 0.9999
+   },
+   {
+    "boxes": 16384,
+    "classical_average_checks_n_over_2": 8192,
+    "classical_over_grover": 81.92,
+    "floor_pi_over_4_sqrt_n": 100,
+    "grover_steps_at_first_peak": 100,
+    "k": 14,
+    "marked_box": 7717,
+    "peak_success_probability": 1.0
+   }
+  ],
+  "seed": 20261126
+ },
+ "experiment": "e06_grover",
+ "question": "How many steps does Grover's quantum search need to find one marked item among N, compared with the N/2 checks of a classical search?"
+}

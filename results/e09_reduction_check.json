@@ -1,0 +1,444 @@
+{
+ "branch": "combinatorics-graphs",
+ "data": {
+  "by_family": {
+   "built": {
+    "instances": 1200,
+    "satisfiable": 0,
+    "unsatisfiable": 1200
+   },
+   "random": {
+    "instances": 5600,
+    "satisfiable": 5600,
+    "unsatisfiable": 0
+   },
+   "twin": {
+    "instances": 1200,
+    "satisfiable": 1109,
+    "unsatisfiable": 91
+   }
+  },
+  "by_setting": [
+   {
+    "clauses": 3,
+    "family": "random",
+    "n": 4,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 4,
+    "family": "random",
+    "n": 4,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 5,
+    "family": "random",
+    "n": 4,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 6,
+    "family": "random",
+    "n": 4,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 7,
+    "family": "random",
+    "n": 4,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 8,
+    "family": "random",
+    "n": 4,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 9,
+    "family": "random",
+    "n": 4,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 3,
+    "family": "random",
+    "n": 5,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 4,
+    "family": "random",
+    "n": 5,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 5,
+    "family": "random",
+    "n": 5,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 6,
+    "family": "random",
+    "n": 5,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 7,
+    "family": "random",
+    "n": 5,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 8,
+    "family": "random",
+    "n": 5,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 9,
+    "family": "random",
+    "n": 5,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 3,
+    "family": "random",
+    "n": 6,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 4,
+    "family": "random",
+    "n": 6,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 5,
+    "family": "random",
+    "n": 6,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 6,
+    "family": "random",
+    "n": 6,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 7,
+    "family": "random",
+    "n": 6,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 8,
+    "family": "random",
+    "n": 6,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 9,
+    "family": "random",
+    "n": 6,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 3,
+    "family": "random",
+    "n": 7,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 4,
+    "family": "random",
+    "n": 7,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 5,
+    "family": "random",
+    "n": 7,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 6,
+    "family": "random",
+    "n": 7,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 7,
+    "family": "random",
+    "n": 7,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 8,
+    "family": "random",
+    "n": 7,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 9,
+    "family": "random",
+    "n": 7,
+    "satisfiable": 200,
+    "trials": 200,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 8,
+    "family": "built",
+    "n": 4,
+    "satisfiable": 0,
+    "trials": 150,
+    "unsatisfiable": 150
+   },
+   {
+    "clauses": 9,
+    "family": "built",
+    "n": 4,
+    "satisfiable": 0,
+    "trials": 150,
+    "unsatisfiable": 150
+   },
+   {
+    "clauses": 8,
+    "family": "built",
+    "n": 5,
+    "satisfiable": 0,
+    "trials": 150,
+    "unsatisfiable": 150
+   },
+   {
+    "clauses": 9,
+    "family": "built",
+    "n": 5,
+    "satisfiable": 0,
+    "trials": 150,
+    "unsatisfiable": 150
+   },
+   {
+    "clauses": 8,
+    "family": "built",
+    "n": 6,
+    "satisfiable": 0,
+    "trials": 150,
+    "unsatisfiable": 150
+   },
+   {
+    "clauses": 9,
+    "family": "built",
+    "n": 6,
+    "satisfiable": 0,
+    "trials": 150,
+    "unsatisfiable": 150
+   },
+   {
+    "clauses": 8,
+    "family": "built",
+    "n": 7,
+    "satisfiable": 0,
+    "trials": 150,
+    "unsatisfiable": 150
+   },
+   {
+    "clauses": 9,
+    "family": "built",
+    "n": 7,
+    "satisfiable": 0,
+    "trials": 150,
+    "unsatisfiable": 150
+   },
+   {
+    "clauses": 8,
+    "family": "twin",
+    "n": 4,
+    "satisfiable": 150,
+    "trials": 150,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 9,
+    "family": "twin",
+    "n": 4,
+    "satisfiable": 115,
+    "trials": 150,
+    "unsatisfiable": 35
+   },
+   {
+    "clauses": 8,
+    "family": "twin",
+    "n": 5,
+    "satisfiable": 150,
+    "trials": 150,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 9,
+    "family": "twin",
+    "n": 5,
+    "satisfiable": 128,
+    "trials": 150,
+    "unsatisfiable": 22
+   },
+   {
+    "clauses": 8,
+    "family": "twin",
+    "n": 6,
+    "satisfiable": 150,
+    "trials": 150,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 9,
+    "family": "twin",
+    "n": 6,
+    "satisfiable": 133,
+    "trials": 150,
+    "unsatisfiable": 17
+   },
+   {
+    "clauses": 8,
+    "family": "twin",
+    "n": 7,
+    "satisfiable": 150,
+    "trials": 150,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 9,
+    "family": "twin",
+    "n": 7,
+    "satisfiable": 133,
+    "trials": 150,
+    "unsatisfiable": 17
+   }
+  ],
+  "graphs_also_solved_by_trying_every_subset": 1600,
+  "instances_checked": 8000,
+  "mismatches": 0,
+  "satisfiable": 6709,
+  "seed": 20261126,
+  "size_relation": {
+   "edges_by_clauses": [
+    {
+     "clauses": 3,
+     "max_edges": 15,
+     "min_edges": 9,
+     "triangle_edges": 9,
+     "vertices": 9
+    },
+    {
+     "clauses": 4,
+     "max_edges": 22,
+     "min_edges": 12,
+     "triangle_edges": 12,
+     "vertices": 12
+    },
+    {
+     "clauses": 5,
+     "max_edges": 31,
+     "min_edges": 15,
+     "triangle_edges": 15,
+     "vertices": 15
+    },
+    {
+     "clauses": 6,
+     "max_edges": 40,
+     "min_edges": 19,
+     "triangle_edges": 18,
+     "vertices": 18
+    },
+    {
+     "clauses": 7,
+     "max_edges": 51,
+     "min_edges": 25,
+     "triangle_edges": 21,
+     "vertices": 21
+    },
+    {
+     "clauses": 8,
+     "max_edges": 72,
+     "min_edges": 28,
+     "triangle_edges": 24,
+     "vertices": 24
+    },
+    {
+     "clauses": 9,
+     "max_edges": 87,
+     "min_edges": 38,
+     "triangle_edges": 27,
+     "vertices": 27
+    }
+   ],
+   "max_edges": 87,
+   "max_vertices": 27,
+   "min_edges": 9,
+   "vertices": "3 * clauses"
+  },
+  "unsatisfiable": 1291,
+  "unsatisfiable_shortfall_m_minus_largest_set": {
+   "1": 1291
+  }
+ },
+ "experiment": "e09_reduction_check",
+ "question": "Does the textbook rewriting of 3-SAT as Independent Set give the same yes/no answer on every instance tested?"
+}

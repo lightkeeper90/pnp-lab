@@ -1,0 +1,352 @@
+{
+ "branch": "probability-physics",
+ "data": {
+  "first_ratio_below_half_sat_by_n": {
+   "100": 4.25,
+   "25": 5.0,
+   "50": 4.5,
+   "75": 4.5
+  },
+  "hardest_ratio_by_n": {
+   "100": 4.25,
+   "25": 5.0,
+   "50": 4.25,
+   "75": 4.5
+  },
+  "median_conflicts_at_hardest_ratio_by_n": {
+   "100": 496.5,
+   "25": 10.0,
+   "50": 33.5,
+   "75": 144.5
+  },
+  "rows": [
+   {
+    "clauses": 50,
+    "max_conflicts": 0,
+    "median_conflicts": 0.0,
+    "n": 25,
+    "ratio": 2.0,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 75,
+    "max_conflicts": 4,
+    "median_conflicts": 0.0,
+    "n": 25,
+    "ratio": 3.0,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 88,
+    "max_conflicts": 11,
+    "median_conflicts": 0.0,
+    "n": 25,
+    "ratio": 3.5,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 100,
+    "max_conflicts": 29,
+    "median_conflicts": 3.5,
+    "n": 25,
+    "ratio": 4.0,
+    "satisfiable": 30,
+    "trials": 40
+   },
+   {
+    "clauses": 106,
+    "max_conflicts": 22,
+    "median_conflicts": 5.0,
+    "n": 25,
+    "ratio": 4.25,
+    "satisfiable": 30,
+    "trials": 40
+   },
+   {
+    "clauses": 112,
+    "max_conflicts": 21,
+    "median_conflicts": 8.0,
+    "n": 25,
+    "ratio": 4.5,
+    "satisfiable": 21,
+    "trials": 40
+   },
+   {
+    "clauses": 125,
+    "max_conflicts": 22,
+    "median_conflicts": 10.0,
+    "n": 25,
+    "ratio": 5.0,
+    "satisfiable": 10,
+    "trials": 40
+   },
+   {
+    "clauses": 150,
+    "max_conflicts": 15,
+    "median_conflicts": 9.0,
+    "n": 25,
+    "ratio": 6.0,
+    "satisfiable": 0,
+    "trials": 40
+   },
+   {
+    "clauses": 200,
+    "max_conflicts": 10,
+    "median_conflicts": 7.0,
+    "n": 25,
+    "ratio": 8.0,
+    "satisfiable": 0,
+    "trials": 40
+   },
+   {
+    "clauses": 100,
+    "max_conflicts": 0,
+    "median_conflicts": 0.0,
+    "n": 50,
+    "ratio": 2.0,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 150,
+    "max_conflicts": 11,
+    "median_conflicts": 0.0,
+    "n": 50,
+    "ratio": 3.0,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 175,
+    "max_conflicts": 69,
+    "median_conflicts": 0.0,
+    "n": 50,
+    "ratio": 3.5,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 200,
+    "max_conflicts": 93,
+    "median_conflicts": 13.0,
+    "n": 50,
+    "ratio": 4.0,
+    "satisfiable": 32,
+    "trials": 40
+   },
+   {
+    "clauses": 212,
+    "max_conflicts": 79,
+    "median_conflicts": 33.5,
+    "n": 50,
+    "ratio": 4.25,
+    "satisfiable": 25,
+    "trials": 40
+   },
+   {
+    "clauses": 225,
+    "max_conflicts": 72,
+    "median_conflicts": 32.5,
+    "n": 50,
+    "ratio": 4.5,
+    "satisfiable": 16,
+    "trials": 40
+   },
+   {
+    "clauses": 250,
+    "max_conflicts": 67,
+    "median_conflicts": 33.5,
+    "n": 50,
+    "ratio": 5.0,
+    "satisfiable": 4,
+    "trials": 40
+   },
+   {
+    "clauses": 300,
+    "max_conflicts": 36,
+    "median_conflicts": 20.0,
+    "n": 50,
+    "ratio": 6.0,
+    "satisfiable": 0,
+    "trials": 40
+   },
+   {
+    "clauses": 400,
+    "max_conflicts": 18,
+    "median_conflicts": 13.0,
+    "n": 50,
+    "ratio": 8.0,
+    "satisfiable": 0,
+    "trials": 40
+   },
+   {
+    "clauses": 150,
+    "max_conflicts": 0,
+    "median_conflicts": 0.0,
+    "n": 75,
+    "ratio": 2.0,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 225,
+    "max_conflicts": 11,
+    "median_conflicts": 0.0,
+    "n": 75,
+    "ratio": 3.0,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 262,
+    "max_conflicts": 105,
+    "median_conflicts": 1.0,
+    "n": 75,
+    "ratio": 3.5,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 300,
+    "max_conflicts": 370,
+    "median_conflicts": 26.0,
+    "n": 75,
+    "ratio": 4.0,
+    "satisfiable": 36,
+    "trials": 40
+   },
+   {
+    "clauses": 319,
+    "max_conflicts": 305,
+    "median_conflicts": 72.5,
+    "n": 75,
+    "ratio": 4.25,
+    "satisfiable": 28,
+    "trials": 40
+   },
+   {
+    "clauses": 338,
+    "max_conflicts": 341,
+    "median_conflicts": 144.5,
+    "n": 75,
+    "ratio": 4.5,
+    "satisfiable": 9,
+    "trials": 40
+   },
+   {
+    "clauses": 375,
+    "max_conflicts": 160,
+    "median_conflicts": 93.0,
+    "n": 75,
+    "ratio": 5.0,
+    "satisfiable": 0,
+    "trials": 40
+   },
+   {
+    "clauses": 450,
+    "max_conflicts": 79,
+    "median_conflicts": 46.0,
+    "n": 75,
+    "ratio": 6.0,
+    "satisfiable": 0,
+    "trials": 40
+   },
+   {
+    "clauses": 600,
+    "max_conflicts": 34,
+    "median_conflicts": 20.5,
+    "n": 75,
+    "ratio": 8.0,
+    "satisfiable": 0,
+    "trials": 40
+   },
+   {
+    "clauses": 200,
+    "max_conflicts": 0,
+    "median_conflicts": 0.0,
+    "n": 100,
+    "ratio": 2.0,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 300,
+    "max_conflicts": 4,
+    "median_conflicts": 0.0,
+    "n": 100,
+    "ratio": 3.0,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 350,
+    "max_conflicts": 183,
+    "median_conflicts": 1.0,
+    "n": 100,
+    "ratio": 3.5,
+    "satisfiable": 40,
+    "trials": 40
+   },
+   {
+    "clauses": 400,
+    "max_conflicts": 1191,
+    "median_conflicts": 73.0,
+    "n": 100,
+    "ratio": 4.0,
+    "satisfiable": 37,
+    "trials": 40
+   },
+   {
+    "clauses": 425,
+    "max_conflicts": 1400,
+    "median_conflicts": 496.5,
+    "n": 100,
+    "ratio": 4.25,
+    "satisfiable": 18,
+    "trials": 40
+   },
+   {
+    "clauses": 450,
+    "max_conflicts": 970,
+    "median_conflicts": 434.0,
+    "n": 100,
+    "ratio": 4.5,
+    "satisfiable": 7,
+    "trials": 40
+   },
+   {
+    "clauses": 500,
+    "max_conflicts": 678,
+    "median_conflicts": 264.5,
+    "n": 100,
+    "ratio": 5.0,
+    "satisfiable": 0,
+    "trials": 40
+   },
+   {
+    "clauses": 600,
+    "max_conflicts": 183,
+    "median_conflicts": 107.0,
+    "n": 100,
+    "ratio": 6.0,
+    "satisfiable": 0,
+    "trials": 40
+   },
+   {
+    "clauses": 800,
+    "max_conflicts": 72,
+    "median_conflicts": 39.0,
+    "n": 100,
+    "ratio": 8.0,
+    "satisfiable": 0,
+    "trials": 40
+   }
+  ],
+  "seed": 20261126
+ },
+ "experiment": "e01_phase_transition",
+ "question": "At what clause-to-variable ratio do random 3-SAT puzzles flip from solvable to unsolvable, and where does the solver hit the most dead ends?"
+}

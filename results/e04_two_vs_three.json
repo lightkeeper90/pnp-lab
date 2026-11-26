@@ -1,0 +1,213 @@
+{
+ "branch": "graph-theory",
+ "data": {
+  "seed": 20261126,
+  "three_sat": [
+   {
+    "clauses": 85,
+    "conflicts_times_per_plus_20_variables": null,
+    "max_conflicts": 12,
+    "median_conflicts": 2,
+    "n": 20,
+    "satisfiable": 17,
+    "trials": 21
+   },
+   {
+    "clauses": 170,
+    "conflicts_times_per_plus_20_variables": 7.0,
+    "max_conflicts": 53,
+    "median_conflicts": 14,
+    "n": 40,
+    "satisfiable": 12,
+    "trials": 21
+   },
+   {
+    "clauses": 255,
+    "conflicts_times_per_plus_20_variables": 4.5,
+    "max_conflicts": 142,
+    "median_conflicts": 63,
+    "n": 60,
+    "satisfiable": 12,
+    "trials": 21
+   },
+   {
+    "clauses": 340,
+    "conflicts_times_per_plus_20_variables": 1.873,
+    "max_conflicts": 298,
+    "median_conflicts": 118,
+    "n": 80,
+    "satisfiable": 13,
+    "trials": 21
+   },
+   {
+    "clauses": 425,
+    "conflicts_times_per_plus_20_variables": 2.6271,
+    "max_conflicts": 1063,
+    "median_conflicts": 310,
+    "n": 100,
+    "satisfiable": 13,
+    "trials": 21
+   },
+   {
+    "clauses": 510,
+    "conflicts_times_per_plus_20_variables": 3.6419,
+    "max_conflicts": 2979,
+    "median_conflicts": 1129,
+    "n": 120,
+    "satisfiable": 11,
+    "trials": 21
+   }
+  ],
+  "three_sat_ratio": 4.25,
+  "two_sat": [
+   {
+    "clauses": 100,
+    "cross_checked_with_search": 21,
+    "edge_visits_per_variable": 2.0,
+    "max_edge_visits": 200,
+    "median_edge_visits": 200,
+    "n": 100,
+    "satisfiable": 21,
+    "trials": 21
+   },
+   {
+    "clauses": 200,
+    "cross_checked_with_search": 21,
+    "edge_visits_per_variable": 2.0,
+    "max_edge_visits": 400,
+    "median_edge_visits": 400,
+    "n": 200,
+    "satisfiable": 21,
+    "trials": 21
+   },
+   {
+    "clauses": 400,
+    "cross_checked_with_search": 0,
+    "edge_visits_per_variable": 2.0,
+    "max_edge_visits": 800,
+    "median_edge_visits": 800,
+    "n": 400,
+    "satisfiable": 21,
+    "trials": 21
+   },
+   {
+    "clauses": 800,
+    "cross_checked_with_search": 0,
+    "edge_visits_per_variable": 2.0,
+    "max_edge_visits": 1600,
+    "median_edge_visits": 1600,
+    "n": 800,
+    "satisfiable": 20,
+    "trials": 21
+   },
+   {
+    "clauses": 1600,
+    "cross_checked_with_search": 0,
+    "edge_visits_per_variable": 2.0,
+    "max_edge_visits": 3200,
+    "median_edge_visits": 3200,
+    "n": 1600,
+    "satisfiable": 21,
+    "trials": 21
+   },
+   {
+    "clauses": 3200,
+    "cross_checked_with_search": 0,
+    "edge_visits_per_variable": 2.0,
+    "max_edge_visits": 6400,
+    "median_edge_visits": 6400,
+    "n": 3200,
+    "satisfiable": 19,
+    "trials": 21
+   }
+  ],
+  "two_sat_agreement_check": [
+   {
+    "clauses": 50,
+    "disagreements": 0,
+    "n": 50,
+    "ratio": 1.0,
+    "satisfiable": 15,
+    "trials": 15,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 75,
+    "disagreements": 0,
+    "n": 50,
+    "ratio": 1.5,
+    "satisfiable": 7,
+    "trials": 15,
+    "unsatisfiable": 8
+   },
+   {
+    "clauses": 100,
+    "disagreements": 0,
+    "n": 50,
+    "ratio": 2.0,
+    "satisfiable": 1,
+    "trials": 15,
+    "unsatisfiable": 14
+   },
+   {
+    "clauses": 100,
+    "disagreements": 0,
+    "n": 100,
+    "ratio": 1.0,
+    "satisfiable": 15,
+    "trials": 15,
+    "unsatisfiable": 0
+   },
+   {
+    "clauses": 150,
+    "disagreements": 0,
+    "n": 100,
+    "ratio": 1.5,
+    "satisfiable": 1,
+    "trials": 15,
+    "unsatisfiable": 14
+   },
+   {
+    "clauses": 200,
+    "disagreements": 0,
+    "n": 100,
+    "ratio": 2.0,
+    "satisfiable": 0,
+    "trials": 15,
+    "unsatisfiable": 15
+   },
+   {
+    "clauses": 200,
+    "disagreements": 0,
+    "n": 200,
+    "ratio": 1.0,
+    "satisfiable": 14,
+    "trials": 15,
+    "unsatisfiable": 1
+   },
+   {
+    "clauses": 300,
+    "disagreements": 0,
+    "n": 200,
+    "ratio": 1.5,
+    "satisfiable": 1,
+    "trials": 15,
+    "unsatisfiable": 14
+   },
+   {
+    "clauses": 400,
+    "disagreements": 0,
+    "n": 200,
+    "ratio": 2.0,
+    "satisfiable": 0,
+    "trials": 15,
+    "unsatisfiable": 15
+   }
+  ],
+  "two_sat_edge_visits_times": 32.0,
+  "two_sat_ratio": 1.0,
+  "two_sat_size_times": 32.0
+ },
+ "experiment": "e04_two_vs_three",
+ "question": "How does the cost of the arrow-following method for 2-SAT grow with size, next to the dead ends of search on 3-SAT?"
+}
